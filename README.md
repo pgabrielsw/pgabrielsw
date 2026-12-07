@@ -1,4 +1,6 @@
-# Olá, eu sou Pablo Gabriel! 👋
+# Olá!,
+# Aqui nesse README, você vai ter um resumo sobre mim,
+# e minhas habilidades até aqui. ;)
 
 ### `Analista de Infraestrutura I` | `Backend Developer in Progress`
 
@@ -75,19 +77,6 @@ Tenho interesse em tecnologia, automação, resolução de problemas e construç
 - Arquitetura de aplicações Backend.
 - Linux e administração de sistemas.
 - Git, GitHub e controle de versão.
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=pgabrielsw&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pgabrielsw&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=pgabrielsw&theme=tokyonight&hide_border=true" />
-</p>
 
 ---
 
