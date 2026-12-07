@@ -1,6 +1,6 @@
-# Olá!,
-# Aqui nesse README, você vai ter um resumo sobre mim,
-# e minhas habilidades até aqui. ;)
+# Olá! 
+Seja bem-vindo ao meu GitHub! ;D
+Aqui você encontra um pouco sobre mim, minhas habilidades, tecnologias e minha evolução na área de tecnologia.
 
 ### `Analista de Infraestrutura I` | `Backend Developer in Progress`
 
